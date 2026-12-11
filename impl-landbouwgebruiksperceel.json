@@ -69,6 +69,10 @@
     }
   ],
   "dataExamples": [
+    {
+      "name": "Datavoorbeelden",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel/tree/main/resources/OSLO-Landbouwgebruiksperceel-IM/artefacts/datavoorbeelden"
+    }
   ],
   "dateOfRegistration": "2026-06-02",
   "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
